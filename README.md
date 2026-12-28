@@ -1,6 +1,6 @@
 <p align="center"><a href="https://livaltura.com/en/"><img src="images/film.jpg" alt="Livaltura, a free flight game: a small yellow aircraft over Galata Tower and the Bosphorus in Istanbul" width="100%"></a></p>
 
-# Livaltura: a free flight game over the real Earth
+# <img src="images/icon.svg" alt="" width="34" height="34"> Livaltura: a free flight game over the real Earth
 
 Fly over real cities while a spoken guide tells you what is below. Livaltura is a free flight simulation game for **Windows, Mac and Linux**, with real terrain, real streets, 12,870 airports and live weather.
 
